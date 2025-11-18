@@ -1,0 +1,14 @@
+====================================
+Fecha: Thu Nov 13 17:47:34 2025
+REPORTE DEL SISTEMA
+
+Total de usuarios: 4
+
+ID: 3 | a
+ID: 0 | s
+ID: 1 | s
+ID: 2 | ssdsd
+
+Total de estaciones: 6
+====================================
+
