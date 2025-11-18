@@ -1,0 +1,66 @@
+# Archivos compilados
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Carpetas de build
+build/
+debug/
+release/
+x64/
+x86/
+Debug/
+Release/
+.qmake.stash
+Proyecto.D8283384/
+
+# Archivos de Qt
+*.pro.user
+*.pro.user.*
+*.autosave
+moc_*
+ui_*
+qrc_*
+Makefile
+Makefile.*
+
+# Archivos de Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+*.suo
+*.sdf
+*.opensdf
+*.ipch
+*.aps
+*.ncb
+*.opendb
+*.cachefile
+*.VC.VC.opendb
+
+# Archivos generados
+*.qrc
+*.ui
+moc_*.cpp
+qrc_*.cpp
+
+# Archivos temporales
+*.log
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.swp
+*.swo
