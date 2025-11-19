@@ -82,7 +82,6 @@ Interfaz gráfica del sistema con tres módulos:
 ## Compilación y Ejecución
 El proyecto puede compilarse utilizando Qt Creator o mediante línea de comandos con qmake.
 
-## Información del Proyecto
 
 **Autor:** Santiago Castro Abarca
 
@@ -92,13 +91,7 @@ El proyecto puede compilarse utilizando Qt Creator o mediante línea de comandos
 **Curso:** Estructuras de Datos II  
 **Ciclo:** II - 2025  
 
-**Profesores:**  
+**ProfesorA:**  
 - Prof. Saray Castro  
-- Prof. Hairol Romero  
 
-**Fechas:**  
-- Asignación: 21 de octubre de 2025  
-- Entrega: 14 de noviembre de 2025  
 
-## Notas
-Este proyecto fue desarrollado con fines académicos como parte del curso de Estructuras de Datos II.
